@@ -23,7 +23,9 @@
 {"@type":"Question","name":"كم التكلفة؟","acceptedAnswer":{"@type":"Answer","text":"تختلف التكلفة حسب كل حالة وخطة العلاج، لذلك نقدّم السعر بعد الاستشارة والتشخيص."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
-<!-- Google Ads global tag (gtag.js) goes here once the ad account is active -->
+<!-- Google tag (gtag.js) - Google Ads AW-18627531186 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18627531186"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18627531186');</script>
 <style>
 /* VOICE: calm, premium, personal — a private clinic introducing its doctor
    IDEA: an elegant printed clinic brochure: ivory paper, fine gold rules, a signed letter from the doctor
@@ -539,7 +541,8 @@ footer{padding-bottom:120px}}
 {
   window.dataLayer=window.dataLayer||[];
   const ev={whatsapp:'click_whatsapp',call:'click_call',maps:'click_maps',form_submit:'form_submit'};
-  document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(a&&ev[a.dataset.cta])window.dataLayer.push({event:ev[a.dataset.cta]})});
+  const conv={whatsapp:'AW-18627531186/a5EsCNDv8csdELKjprJF',call:'AW-18627531186/VW-FCLvv8csdELKjprJF',form_submit:'AW-18627531186/16XGCM6A8ssdELKjprJF'};
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-cta]');if(!a)return;const k=a.dataset.cta;if(ev[k])window.dataLayer.push({event:ev[k]});if(conv[k]&&typeof gtag==='function')gtag('event','conversion',{send_to:conv[k]});});
   const rail=document.getElementById('rail');
   const step=()=>{const c=rail.querySelector('.case');return c?c.getBoundingClientRect().width+24:300};
   document.getElementById('next').addEventListener('click',()=>rail.scrollBy({left:-step(),behavior:'smooth'}));
