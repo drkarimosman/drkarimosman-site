@@ -471,6 +471,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       <button class="tab" role="tab" aria-selected="true" data-case="0" data-en="All-on-X · Case 1"><bdi class="nw">All-on-X</bdi> · الحالة ١</button>
       <button class="tab" role="tab" aria-selected="false" data-case="1" data-en="Both jaws · Case 2">الفكّان · الحالة ٢</button>
       <button class="tab" role="tab" aria-selected="false" data-case="2" data-en="Veneers · Case 3">فينير · الحالة ٣</button>
+      <button class="tab" role="tab" aria-selected="false" data-case="3" data-en="Single implant · Case 4">زرعة واحدة · الحالة ٤</button>
     </div>
     <div class="cmpwrap">
       <div class="cmp" id="cmp" dir="ltr">
@@ -808,7 +809,10 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       en:['All-on-X, upper and lower jaws','A complete fixed smile for both jaws, with one clear plan, stage by stage, from the first visit to the final teeth.']},
     {b:'c5-before.jpg',a:'c5-after.jpg',tag:'Veneers',
       ar:['فينير وتجميل الابتسامة','تصحيح اللون والشكل والمسافات بقشور رقيقة، مصممة رقمياً لتناسب ملامح الوجه وتبدو طبيعية.'],
-      en:['Veneers and smile design','Colour, shape and gaps corrected with thin veneers, designed digitally to suit the face and look natural.']}
+      en:['Veneers and smile design','Colour, shape and gaps corrected with thin veneers, designed digitally to suit the face and look natural.']},
+    {b:'c7-before.jpg',a:'c7-after.jpg',tag:'Single implant',
+      ar:['زراعة سن واحدة','سن مفقودة عُوِّضت بزرعة واحدة وتاج ثابت، بلون وشكل يناسبان الأسنان المجاورة.'],
+      en:['Single implant','A missing tooth replaced with a single implant and a fixed crown, matched in colour and shape to the teeth beside it.']}
   ];
   const cmp=D.getElementById('cmp'),bf=D.getElementById('bf'),af=D.getElementById('af'),rng=cmp.querySelector('input');
   const ctag=D.getElementById('ctag'),ctitle=D.getElementById('ctitle'),ctext=D.getElementById('ctext');
